@@ -9,10 +9,10 @@ let package = Package(
         .library(name: "SkipCDemo", type: .dynamic, targets: ["SkipCDemo"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-unit.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-foundation.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-ffi.git", from: "1.0.0")
+        .package(url: "https://github.com/skiptools/skip.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-unit.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-foundation.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-ffi.git", from: "1.0.0")
     ],
     targets: [
         .target(name: "SkipCDemo", dependencies: [
